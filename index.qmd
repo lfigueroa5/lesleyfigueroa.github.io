@@ -1,0 +1,38 @@
+---
+title: ""
+---
+
+```{=html}
+<div class="hero-banner">
+  <div class="hero-overlay">
+    <h1 class="hero-title">Lesley Figueroa</h1>
+  </div>
+</div>
+```
+
+::: {.about-section}
+
+:::: {.about-grid}
+
+::: {.about-photo}
+![](images/headshot.jpeg){.headshot}
+
+**Lesley Figueroa** (she/her)
+PhD Student, Bren School
+University of California, Santa Barbara
+[lesleyfigueroa@ucsb.edu](mailto:lesleyfigueroa@ucsb.edu)
+:::
+
+::: {.about-text}
+## About Me
+
+I am a PhD student at the [Bren School of Environmental Science and Management](https://bren.ucsb.edu/) at UC Santa Barbara, co-advised by [Chris Free](https://chrismfree.com/) and [Steve Gaines](https://gaineslabucsb.com/). My research focuses on the relationships among marine species distributions, changing oceanographic conditions, and human uses of the ocean. I am especially interested in how adaptive and dynamic ocean management can be used to alleviate potential conflicts, such as those arising from fisheries bycatch or protected spaces.
+
+Prior to Bren, I obtained my Bachelor's of Science degree in Aquatic Biology and Environmental Studies from the University of California, Santa Barbara (UCSB).
+
+During my free time, I can be found scuba diving, baking banana bread, and on a run by the beach. 
+:::
+
+::::
+
+:::
