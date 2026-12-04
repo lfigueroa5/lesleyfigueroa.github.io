@@ -1,12 +1,5 @@
 [
   {
-    "objectID": "contact.html",
-    "href": "contact.html",
-    "title": "Contact",
-    "section": "",
-    "text": "I welcome inquiries about my research, potential collaborations, or general questions.\n\nEmail lesleyfigueroa@ucsb.edu\nMailing Address Bren School of Environmental Science & Management University of California, Santa Barbara Santa Barbara, CA 93106\nGitHub github.com/lfigueroa5"
-  },
-  {
     "objectID": "cv.html",
     "href": "cv.html",
     "title": "Curriculum Vitae",
@@ -33,6 +26,13 @@
     "title": "Research",
     "section": "Past Research",
     "text": "Past Research\nMaster’s Research — Moss Landing Marine Laboratories My master’s research aimed to better understand the efficacy of small-scale species distribution models of continental shelf fishes off California, using stereo-video landers to rapidly assess fish diversity and community assemblages.\nCalifornia Sea Grant State Fellowship — CA Fish and Game Commission As a Sea Grant State Fellow, I worked at the California Fish and Game Commission, gaining hands-on experience at the science-policy interface and in the regulatory process for California fisheries management."
+  },
+  {
+    "objectID": "contact.html",
+    "href": "contact.html",
+    "title": "Contact",
+    "section": "",
+    "text": "I welcome inquiries about my research, potential collaborations, or general questions.\n\nEmail lesleyfigueroa@ucsb.edu\nMailing Address Bren School of Environmental Science & Management University of California, Santa Barbara Santa Barbara, CA 93106\nGitHub github.com/lfigueroa5"
   },
   {
     "objectID": "index.html#about-me",
